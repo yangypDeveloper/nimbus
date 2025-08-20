@@ -1,0 +1,6 @@
+.idea
+*.BAK
+*.apk
+*.ipa
+*.hap
+__pycache__
